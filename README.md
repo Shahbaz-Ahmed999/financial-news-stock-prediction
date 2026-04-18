@@ -1,8 +1,8 @@
-# Financial News Analysis \& Stock Price Prediction
+# Financial News Analysis & Stock Price Prediction
 
-[!\[Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
-[!\[Jupyter](https://img.shields.io/badge/Notebook-Jupyter-orange?logo=jupyter)](https://jupyter.org/)
-[!\[License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Notebook-Jupyter-orange?logo=jupyter)](https://jupyter.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 An end-to-end data science project that analyses **32,715 Reuters financial news articles (2018–2020)**, extracts stock tickers using NLP, retrieves historical financial data, forecasts stock prices with three models, and evaluates the impact of news sentiment on stock price movements.
 
