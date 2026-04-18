@@ -1,0 +1,50 @@
+# ============================================================
+#  Financial News Analysis & Stock Price Prediction
+#  .gitignore
+# ============================================================
+
+# ── Confidential task brief ───────────────────────────────────
+CANDIDATES EVALUATION TASK.pdf
+
+# ── Large derived / intermediate files ───────────────────────
+# These are reproducible by running the notebook end-to-end.
+outputs/task1/reuters_cleaned.csv
+outputs/task3/ohlcv/
+outputs/task3/task3_retrieval.log
+outputs/task5/articles_with_sentiment.csv
+
+# ── Python cache ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ── Jupyter notebook checkpoints ─────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+
+# ── IDE / editor files ────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS generated files ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── API keys / secrets (never commit these) ──────────────────
+.env
+secrets.py
+config_local.py

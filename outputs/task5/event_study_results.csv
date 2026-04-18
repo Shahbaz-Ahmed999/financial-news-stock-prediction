@@ -1,0 +1,11 @@
+ticker,sentiment,n_events,mean_CAR,std_CAR,t_statistic,p_value,significant
+BA,positive,233,-0.3781,5.4475,-1.0573,0.2915,False
+BA,negative,251,-0.5678,6.6055,-1.3592,0.1753,False
+TSLA,positive,170,1.4694,10.7074,1.784,0.0762,False
+TSLA,negative,167,-0.5786,10.115,-0.737,0.4622,False
+AMZN,positive,244,0.1003,4.0218,0.3887,0.6978,False
+AMZN,negative,108,-0.3725,4.825,-0.7985,0.4263,False
+AAPL,positive,169,0.1844,4.1344,0.578,0.564,False
+AAPL,negative,141,-0.1591,4.0992,-0.4593,0.6467,False
+META,positive,146,0.2668,4.1503,0.7742,0.4401,False
+META,negative,147,-0.4926,4.3669,-1.3629,0.175,False

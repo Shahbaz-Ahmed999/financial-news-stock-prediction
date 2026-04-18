@@ -1,0 +1,38 @@
+# ============================================================
+#  Financial News Analysis & Stock Price Prediction
+#  requirements.txt
+#  Install with: pip install -r requirements.txt
+# ============================================================
+
+# ── Core data science ─────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# ── Visualisation ────────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+
+# ── NLP & ticker extraction ───────────────────────────────────
+spacy>=3.7.0
+rapidfuzz>=3.0.0
+# After installing spacy, also run:
+# python -m spacy download en_core_web_lg
+
+# ── Financial data ───────────────────────────────────────────
+yfinance>=0.2.31
+
+# ── Time-series modelling ─────────────────────────────────────
+statsmodels>=0.14.0
+prophet>=1.1.5
+
+# ── Machine learning ─────────────────────────────────────────
+scikit-learn>=1.3.0
+
+# ── Sentiment analysis ───────────────────────────────────────
+vaderSentiment>=3.3.2
+
+# ── Notebook environment ─────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.0.0

@@ -1,0 +1,76 @@
+ticker,rank,term,tfidf_score
+BA,1,boeing,0.296181
+BA,2,max,0.204305
+BA,3,boeing max,0.123449
+BA,4,airlines,0.101557
+BA,5,aircraft,0.097307
+BA,6,jet,0.078138
+BA,7,jets,0.072855
+BA,8,planemaker,0.0701
+BA,9,airbus,0.06944
+BA,10,air,0.068731
+BA,11,aviation,0.066004
+BA,12,grounded,0.064695
+BA,13,crashes,0.056741
+BA,14,crash,0.054116
+BA,15,planes,0.053145
+TSLA,1,tesla,0.330868
+TSLA,2,musk,0.167465
+TSLA,3,electric,0.136281
+TSLA,4,elon,0.110142
+TSLA,5,elon musk,0.109598
+TSLA,6,model,0.109051
+TSLA,7,car,0.086454
+TSLA,8,carmaker,0.073679
+TSLA,9,vehicle,0.071413
+TSLA,10,electric carmaker,0.065787
+TSLA,11,electric car,0.059916
+TSLA,12,maker,0.059065
+TSLA,13,tesla elon,0.056199
+TSLA,14,cars,0.053605
+TSLA,15,production,0.052982
+AMZN,1,amazon,0.37406
+AMZN,2,com,0.186495
+AMZN,3,amazon com,0.183814
+AMZN,4,online,0.086559
+AMZN,5,delivery,0.062816
+AMZN,6,walmart,0.052708
+AMZN,7,retailer,0.049206
+AMZN,8,commerce,0.049094
+AMZN,9,service,0.048607
+AMZN,10,bezos,0.045383
+AMZN,11,giant,0.043197
+AMZN,12,market,0.043174
+AMZN,13,cloud,0.042905
+AMZN,14,google,0.042609
+AMZN,15,india,0.041661
+AAPL,1,apple,0.373583
+AAPL,2,iphone,0.123127
+AAPL,3,iphones,0.069991
+AAPL,4,sales,0.057437
+AAPL,5,maker,0.053898
+AAPL,6,market,0.050452
+AAPL,7,qualcomm,0.049066
+AAPL,8,wall,0.046001
+AAPL,9,iphone maker,0.045177
+AAPL,10,foxconn,0.042666
+AAPL,11,street,0.042624
+AAPL,12,wall street,0.042624
+AAPL,13,technology,0.041308
+AAPL,14,data,0.040931
+AAPL,15,google,0.040384
+META,1,facebook,0.348768
+META,2,data,0.11994
+META,3,social,0.092245
+META,4,users,0.085109
+META,5,privacy,0.079463
+META,6,media,0.079257
+META,7,social media,0.073461
+META,8,zuckerberg,0.0728
+META,9,google,0.069916
+META,10,tech,0.060001
+META,11,libra,0.056059
+META,12,network,0.049607
+META,13,digital,0.04864
+META,14,mark,0.048171
+META,15,mark zuckerberg,0.045096
